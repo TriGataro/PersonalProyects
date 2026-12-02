@@ -13,7 +13,7 @@ export const catalogProyects = [
 	},
     {
 		"id": 3,
-		"name": "Juego Sodoku",
+		"name": "Juego Sudoku",
 		"link": "https://trigataro.github.io/SodokuPlus",
 		"visible": true
 	},
