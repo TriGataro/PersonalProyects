@@ -1,5 +1,3 @@
-import { PROJECT_META } from "./data.js";
-
 // Escapa caracteres especiales antes de insertar texto en el HTML.
 function escapeHtml(value) {
     return String(value)
@@ -25,14 +23,12 @@ function getSafeUrl(value) {
     return null;
 }
 
-// Devuelve la información visual del proyecto o unos valores genéricos.
-function getProjectMeta(project) {
-    return PROJECT_META[project.id] || {
-        icon: "bi-code-slash",
-        category: "Proyecto",
-        description: "Explora este proyecto web publicado por Trigataro."
-    };
-}
+// Valores genéricos para los campos que un proyecto no defina.
+const DEFAULT_META = {
+    icon: "bi-code-slash",
+    category: "Proyecto",
+    description: "Explora este proyecto web publicado por Trigataro."
+};
 
 // Crea las tarjetas de los proyectos visibles definidos en data.js.
 export function renderProjects(projects) {
@@ -69,7 +65,7 @@ export function renderProjects(projects) {
     const fragment = document.createDocumentFragment();
 
     visibleProjects.forEach((project) => {
-        const meta = getProjectMeta(project);
+        const meta = { ...DEFAULT_META, ...project };
         const url = getSafeUrl(project.link);
         const name = escapeHtml(project.name || "Proyecto sin nombre");
 
@@ -80,7 +76,7 @@ export function renderProjects(projects) {
                 <div class="card-body d-flex flex-column p-4">
                     <div class="d-flex align-items-start justify-content-between gap-3 mb-4">
                         <span class="project-icon" aria-hidden="true">
-                            <i class="bi ${meta.icon}"></i>
+                            <i class="bi ${escapeHtml(meta.icon)}"></i>
                         </span>
                     </div>
                     <span class="project-type mb-3">${escapeHtml(meta.category)}</span>
