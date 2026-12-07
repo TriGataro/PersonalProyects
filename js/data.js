@@ -40,6 +40,12 @@ export const catalogProyects = [
 		"name": "Gemas Inifinitas.",
 		"link": "https://trigataro.github.io/GemasInfinitas/",
 		"visible": true
+	},
+	{
+		"id": 8,
+		"name": "Generador de QR code.",
+		"link": "https://trigataro.github.io/qrstudio",
+		"visible": true
 	}
 ]
 
@@ -80,5 +86,10 @@ export const PROJECT_META = {
         icon: "bi-rocket-takeoff-fill",
         category: "Juego",
         description: "Puzzle de eliminacion de joyas."
+    },
+	8: {
+        icon: "bi-qr-code",
+        category: "Herramienta",
+        description: "Generador de código QR on-line."
     }
 };
