@@ -25,33 +25,15 @@ export const PROJECTS = [
     },
     {
         id: 3,
-        name: "Sudoku",
+        name: "Pack de Juegos",
         category: "Juego",
         icon: "bi-grid-3x3",
-        description: "Pon a prueba tu lógica y concentración con este clásico juego de números.",
-        link: "https://trigataro.github.io/SodokuPlus",
+        description: "Pon a prueba tu lógica y concentración con esta coleccón de juegos.",
+        link: "https://trigataro.github.io/Gamepack",
         visible: true
     },
     {
         id: 4,
-        name: "Tributo a Galaga",
-        category: "Juego",
-        icon: "bi-rocket-takeoff-fill",
-        description: "Homenaje arcade al clásico Galaga, con naves espaciales y disparos.",
-        link: "https://trigataro.github.io/naves",
-        visible: true
-    },
-    {
-        id: 5,
-        name: "Mahjong relajante",
-        category: "Juego",
-        icon: "bi-stack",
-        description: "Un clásico de fichas con emojis, ideal para desestresarse.",
-        link: "https://trigataro.github.io/Emojijong/",
-        visible: true
-    },
-    {
-        id: 6,
         name: "Descargador de videos para Windows",
         category: "Software",
         icon: "bi-download",
@@ -60,21 +42,21 @@ export const PROJECTS = [
         visible: true
     },
     {
-        id: 7,
-        name: "Gemas Infinitas",
-        category: "Juego",
-        icon: "bi-gem",
-        description: "Puzzle en el que combinas y eliminas joyas.",
-        link: "https://trigataro.github.io/GemasInfinitas/",
-        visible: true
-    },
-    {
-        id: 8,
+        id: 5,
         name: "Generador de códigos QR",
         category: "Herramienta",
         icon: "bi-qr-code",
         description: "Crea códigos QR en línea.",
         link: "https://trigataro.github.io/qrstudio",
         visible: true
-    }
+    },
+    {
+        id: 6,
+        name: "Aprendizaje de lenguaje y matemáticas",
+        category: "Educación",
+        icon: "bi-alphabet",
+        description: "Juegos de aprendizaje didactico de lenguaje y matemática para Kinder.",
+        link: "https://trigataro.github.io/Educativo/",
+        visible: true
+    },
 ];
