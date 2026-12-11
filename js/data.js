@@ -27,7 +27,7 @@ export const PROJECTS = [
         id: 3,
         name: "Pack de Juegos",
         category: "Juego",
-        icon: "bi-grid-3x3",
+        icon: "bi-controller",
         description: "Pon a prueba tu lógica y concentración con esta coleccón de juegos.",
         link: "https://trigataro.github.io/Gamepack",
         visible: true
