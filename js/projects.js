@@ -34,7 +34,6 @@ const DEFAULT_META = {
 export function renderProjects(projects) {
     const projectGrid = document.getElementById("projectGrid");
     const projectCount = document.getElementById("projectCount");
-    const heroProjectCount = document.getElementById("heroProjectCount");
     const emptyState = document.getElementById("emptyState");
 
     if (!projectGrid) {
@@ -49,10 +48,6 @@ export function renderProjects(projects) {
 
     if (projectCount) {
         projectCount.textContent = String(visibleProjects.length);
-    }
-
-    if (heroProjectCount) {
-        heroProjectCount.textContent = String(visibleProjects.length);
     }
 
     if (visibleProjects.length === 0) {
