@@ -9,7 +9,7 @@ export const PROJECTS = [
         id: 1,
         name: "Versículos bíblicos y concordancia",
         category: "Fe y estudio",
-        icon: "bi-book-half",
+        icon: "bi-journals",
         description: "Consulta versículos bíblicos y explora una concordancia de forma rápida y sencilla.",
         link: "https://trigataro.github.io/RandomVerse",
         visible: true
@@ -18,7 +18,7 @@ export const PROJECTS = [
         id: 2,
         name: "Catálogo de ventas",
         category: "Catálogo",
-        icon: "bi-shop-window",
+        icon: "bi-bag-fill",
         description: "Catálogo digital de productos y ventas pensado para la gestión comercial.",
         link: "https://trigataro.github.io/Tamamarindo-Catalogo",
         visible: true
@@ -36,7 +36,7 @@ export const PROJECTS = [
         id: 4,
         name: "Descargador de videos para Windows",
         category: "Software",
-        icon: "bi-download",
+        icon: "bi-cloud-arrow-down-fill",
         description: "Descarga música y videos directo a tu escritorio. Solo descarga y descomprime.",
         link: "https://1drv.ms/u/c/9c82272ba192b94d/IQCQA3HfU1F7RKBLyiktn55lAe4o2QjNB7Fv0jLNKQ2NrlU?e=qUu3iV",
         visible: true
@@ -54,7 +54,7 @@ export const PROJECTS = [
         id: 6,
         name: "Aprendizaje de lenguaje y matemáticas",
         category: "Educación",
-        icon: "bi-alphabet",
+        icon: "bi-mortarboard-fill",
         description: "Juegos de aprendizaje didactico de lenguaje y matemática para Kinder.",
         link: "https://trigataro.github.io/Educativo/",
         visible: true
